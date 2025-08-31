@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac-Toe</title>
+  <meta name="description" content="Simple Tic-Tac-Toe you can deploy on GitHub Pages.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Tic‑Tac‑Toe</h1>
+      <p class="tagline">Click a square to play. Human is <strong>X</strong>.</p>
+    </header>
+
+    <section class="controls">
+      <label for="mode">Mode:</label>
+      <select id="mode" aria-label="Game mode">
+        <option value="two">Two Players</option>
+        <option value="easy">Vs Computer — Easy</option>
+        <option value="hard">Vs Computer — Hard</option>
+      </select>
+
+      <button id="reset" class="btn">Reset Game</button>
+      <button id="resetScores" class="btn btn-secondary">Reset Scores</button>
+    </section>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score"><span>X Wins</span><strong id="xWins">0</strong></div>
+      <div class="score"><span>Draws</span><strong id="draws">0</strong></div>
+      <div class="score"><span>O Wins</span><strong id="oWins">0</strong></div>
+    </section>
+
+    <section class="status" aria-live="polite" id="status">Current player: X</section>
+
+    <section class="board" role="grid" aria-label="Tic-Tac-Toe Board">
+      <!-- 9 buttons for cells -->
+      <button class="cell" data-index="0" role="gridcell" aria-label="Cell 1"></button>
+      <button class="cell" data-index="1" role="gridcell" aria-label="Cell 2"></button>
+      <button class="cell" data-index="2" role="gridcell" aria-label="Cell 3"></button>
+      <button class="cell" data-index="3" role="gridcell" aria-label="Cell 4"></button>
+      <button class="cell" data-index="4" role="gridcell" aria-label="Cell 5"></button>
+      <button class="cell" data-index="5" role="gridcell" aria-label="Cell 6"></button>
+      <button class="cell" data-index="6" role="gridcell" aria-label="Cell 7"></button>
+      <button class="cell" data-index="7" role="gridcell" aria-label="Cell 8"></button>
+      <button class="cell" data-index="8" role="gridcell" aria-label="Cell 9"></button>
+    </section>
+
+    <footer class="footer">
+      <small>Made with plain HTML/CSS/JS. Deploy anywhere.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
